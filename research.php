@@ -4,6 +4,9 @@
 
             <b>Machine Learning</b>
 
+            <p><i>Cross Encoders for Natural Logic: Data and Models</i>, 2026 [<a href="https://arxiv.org/abs/2612.30435">arxiv</a>]<br>
+            <small class="text-muted">with <a href="https://dbourget.com/">David Bourget</a> and <a href="https://kkapulkin.github.io/">Chris Kapulkin</a></small></p>
+
             <p><i>Reading Fine-Tuning Diffs Through Lenses: Model Diffing for Backdoor Detection</i>, 2026 [<a href="https://arxiv.org/abs/2611.34758">arxiv</a>]<br>
             <small class="text-muted">with <a href="https://benconnors.ca/">Ben Connors</a> and <a href="https://kkapulkin.github.io/">Chris Kapulkin</a></small></p>
 
